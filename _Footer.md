@@ -1,0 +1,12 @@
+pedro@summa-sci.com
+juan@argos.com
+cata@grupoargos.com
+richard@celsia.com
+pedro@summa-sci.com
+juan@argos.com
+cata@grupoargos.com
+richard@celsia.com
+pedro@summa-sci.com
+juan@argos.com
+cata@grupoargos.com
+richard@celsia.com
